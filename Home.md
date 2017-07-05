@@ -1,1 +1,1 @@
-Welcome to the MyNotes wiki!
+這是我的第一篇wiki,我將用來記錄目前的前端學習
